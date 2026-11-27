@@ -1,3 +1,5 @@
+> **Archiviert (27. Nov. 2026):** GENRA CHOP ist umgezogen in den Überordner [Genra-for-Vcv](https://github.com/Camillowup/Genra-for-Vcv), Ordner `chop/`. Dieses Repo bleibt zum Nachlesen, wird aber nicht mehr weitergeführt.
+
 # GENRA CHOP
 
 *English version. Deutsche Fassung: [README.de.md](README.de.md).*
